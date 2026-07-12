@@ -147,10 +147,10 @@ export default function Admin() {
             <div className="admin-panel active">
               <div className="admin-header"><h2>Welcome back, {user?.name || 'Admin'} 👋</h2></div>
               <div className="admin-stats">
-                <div className="stat-card"><div className="emoji"><img src="images/Project-icon.png" alt="Project" /></div><div className="num">{projects.length}</div><div className="label">Projects</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/Technology.png" alt="Skill" /></div><div className="num">{skills.length}</div><div className="label">Skills</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/resume-builder.png" alt="Blog Post" /></div><div className="num">{blog.length}</div><div className="label">Blog Posts</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/message.png" alt="Message" /></div><div className="num">{messages.length}</div><div className="label">Messages</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/Project-icon.png" alt="Project" /></div><div className="num">{projects.length}</div><div className="label">Projects</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/Technology.png" alt="Skill" /></div><div className="num">{skills.length}</div><div className="label">Skills</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/resume-builder.png" alt="Blog Post" /></div><div className="num">{blog.length}</div><div className="label">Blog Posts</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/message.png" alt="Message" /></div><div className="num">{messages.length}</div><div className="label">Messages</div></div>
               </div>
               <p style={{ color: 'var(--text-dim)', fontSize: '.9rem' }}>
                 Use the sidebar to manage your portfolio's dynamic content. All changes are saved through the REST API and reflect instantly on the live site.
